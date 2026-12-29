@@ -1,3 +1,5 @@
+Last updated: 2026-12-23
+
 # مكتبة nac_validate للغة APL
 
 مكتبة nac_validate للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nac_validate`.
